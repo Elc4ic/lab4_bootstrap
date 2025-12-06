@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Электростанции мира</title>
+    <title>Лабораторная работа Bootstrap</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="#">Электростанции мира</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Главная</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">Станции</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Страны</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">История</a></li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Поиск">
+                <button class="btn btn-light" type="submit">Найти</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+<div id="stationsCarousel" class="carousel slide mt-3 container" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="../res/Dangjin_TPS.jpg" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="../res/FuttsuPowerStation.jpg" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="../res/Leningrad_NPP.jpg" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="../res/Shin_Wolsong.jpg" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="../res/Tarbela_Dam.png" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="../res/Three_Gorges_Dam.jpg" class="d-block w-100" style="height: 300px;" alt="">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#stationsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#stationsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+
+<div class="container mt-4">
+
+    <div class="row g-3">
+
+        <div class="col-md-3">
+                    <h4 class="title">Атомная энергетика</h4>
+                    <p class="text">
+                        Принцип получения энергии основан на ядерном делении: в реакторе используется ядерное топливо.
+                    </p>
+                    <a href="#" class="btn btn-primary">Подробнее »</a>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 bg-info-subtle align-items-center">
+                <div class="row g-0 ">
+                    <div class="col-md-4">
+                        <img src="../res/Three_Gorges_Dam.jpg" class="img-fluid object-fit-cover p-3 rounded-pill">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title">Три ущелья</h4>
+                            <p class="card-text">
+                                Гидроэлектростанция на реке Янцзы, крупнейшая в мире по мощности (22,5 ГВт).
+                            </p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-3 mt-1">
+
+        <div class="col-md-4">
+            <div class="card h-100 bg-warning-subtle rounded">
+                <img src="../res/Dangjin_TPS.jpg" class="object-fit-cover h-50 p-3 rounded-pill">
+                <div class="card-body">
+                    <h4 class="card-title">Электростанция Дангджин</h4>
+                    <p class="card-text">Одна из крупнейших угольных электростанций в мире (Южная Корея).</p>
+                    <button class="btn btn-primary">Подробнее</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 bg-warning-subtle">
+                <img src="../res/FuttsuPowerStation.jpg" class="card-img-top object-fit-cover h-50 p-3 rounded-pill">
+                <div class="card-body">
+                    <h4 class="card-title">Futtsu Power Station</h4>
+                    <p class="card-text">Высокоэффективная газовая электростанция в префектуре Тиба (Япония).</p>
+                    <button class="btn btn-primary">Подробнее</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 rounded-3 bg-warning-subtle">
+                <img src="../res/Leningrad_NPP.jpg" class="card-img-top object-fit-cover h-50 p-3 rounded-pill">
+                <div class="card-body">
+                    <h4 class="card-title">Ленинградская АЭС</h4>
+                    <p class="card-text">Атомная электростанция в городе Сосновый Бор на берегу Финского залива.</p>
+                    <button class="btn btn-primary">Подробнее</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="row g-3 mt-1 justify-content-end">
+
+        <div class="col-md-6">
+            <div class="card h-100 bg-info-subtle">
+                <div class="row g-0">
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h4 class="card-title">Дамба Тарбела</h4>
+                            <p class="card-text">Крупнейшая ГЭС Пакистана на реке Инд.</p>
+                            <button class="btn btn-primary">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="../res/Tarbela_Dam.png" class="img-fluid h-100 object-fit-cover p-3 rounded-pill">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+                <h4 >Солнечная энергетика</h4>
+                <p >Широко используется в космосе — спутники, марсоходы, МКС.</p>
+                <a href="#" class="btn btn-primary">Подробнее »</a>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
